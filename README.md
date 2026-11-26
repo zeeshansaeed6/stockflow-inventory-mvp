@@ -4,6 +4,8 @@ A multi-tenant SaaS inventory management app. Sign up with an organization, mana
 
 Built as a 6-hour MVP, then extended with categories, suppliers, reports and a stock-movement history.
 
+![StockFlow landing page](docs/screenshots/landing.jpg)
+
 ## Live Demo
 
 - **App:** https://stockflow-inventory.pages.dev
